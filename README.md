@@ -19,4 +19,4 @@ print("hrllo")
 $$y=2x^2$$
 
 this is inline $y=2x^2$
-
+haalallalala bambolina land 
